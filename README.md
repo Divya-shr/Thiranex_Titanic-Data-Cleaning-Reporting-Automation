@@ -83,17 +83,6 @@ The dataset was cleaned and prepared using Microsoft Excel before being imported
 * First-class passengers paid significantly higher fares than other classes.
 * Data cleaning improved dataset quality and reporting reliability.
 
----
-
-## Dashboard Preview
-
-> Add your dashboard screenshot here.
-
-```text
-Screenshots/dashboard.png
-```
-
----
 
 ## Tools & Technologies
 
